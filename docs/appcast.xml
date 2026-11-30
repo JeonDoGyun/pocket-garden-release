@@ -4,13 +4,13 @@
     <title>포켓가든 업데이트</title>
     <link>https://jeondogyun.github.io/pocket-garden-release/</link>
     <item>
-      <title>포켓가든 1.4.1</title>
-      <pubDate>Mon, 16 Nov 2026 01:01:34 +0000</pubDate>
-      <sparkle:version>9</sparkle:version>
-      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <title>포켓가든 1.5.0</title>
+      <pubDate>Mon, 30 Nov 2026 00:56:37 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;화면과 사용성&lt;/h3&gt;&lt;p&gt;진화 도구 확인 창에서 진화 전후 모습과 사용할 도구를 중앙에 배치하고, 취소·진화 버튼의 크기와 간격을 맞췄습니다.&lt;/p&gt;&lt;p&gt;도감의 ‘내 친구들’을 눌렀을 때 파트너와 파티가 바뀌던 문제를 수정했습니다. 파트너 선택과 파티 편성은 홈에서 할 수 있습니다.&lt;/p&gt;&lt;p&gt;‘내 친구들’ 카드에 마우스를 올렸을 때 배경색이 바뀌는 효과는 유지합니다.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/JeonDoGyun/pocket-garden-release/releases/download/v1.4.1/PokeGarden-1.4.1-arm64.zip" length="590502642" type="application/octet-stream" sparkle:edSignature="vRwElZBVYS8QuHkGlw0jxypA8zotWI34Yp/U1LgqtTFsP54UU6nGBvrZFr7BAVZCt9staw6mHe8AcVAaaBBLDw==" />
+      <description>&lt;h3&gt;탐사와 앨범&lt;/h3&gt;&lt;p&gt;모든 배경을 탐사지로 확장했어요. 환경 8종 분류·이름 검색으로 장소를 찾고, 장소별 경로 2개와 기념품 3종을 모아요. 기존 앨범·진행 중인 탐사 기록은 유지해요.&lt;/p&gt;&lt;p&gt;탐사 출발 화면에 풍경·경로·발견물을 배치하고 친구 선택 영역을 정리했어요. 취소와 출발 버튼 높이를 맞추고, 동행 빼기는 친구 선택 옆으로 옮겼어요. 최근 탐사 12회도 다시 볼 수 있어요.&lt;/p&gt;&lt;p&gt;탐사 앨범 추가: 전체 배경 60곳과 앨범 63페이지. 현재 보유 친구는 최초 진입 시 현재 모습으로 등록하며, 개체별 등록 모습을 고정해 같은 앨범에 진화 전후로 중복 등록할 수 없어요.&lt;/p&gt;&lt;p&gt;친구 1~2마리와 출발 이후의 입력·출력 150,000 토큰으로 탐사해요. 지역 기념품 3종을 1개씩 사용하면 해당 지역 포켓몬을 랜덤으로 만나요. 이로치 확률은 1/128(일반 풀숲의 32배)이며 포획권은 필요 없어요.&lt;/p&gt;&lt;p&gt;탐사지 배경의 전용 풀숲 모달에 기대감을 주는 등장 연출을 추가했어요. 닫거나 재시작해도 같은 친구가 기다리며, 기념품을 써도 앨범 기록과 해금한 풍경은 유지돼요. 기존 탐사 기록과 사용하지 않은 만남 기회는 기념품 수량으로 이전해요.&lt;/p&gt;&lt;p&gt;홈 탐사 진행률을 금색 진행 바와 퍼센트로 함께 표시해요.&lt;/p&gt;&lt;p&gt;완성한 앨범 풍경을 홈에 전시하고 수집 목표를 홈에서 확인할 수 있어요. 기존 픽셀 배경·포켓몬 애니메이션과 전용 기념품 픽셀 아이콘 9종을 적용했어요.&lt;/p&gt;&lt;h3&gt;이로치 등장 연출&lt;/h3&gt;&lt;p&gt;이로치가 일반 풀숲과 탐사에서 등장할 때 4세대 플라티나 원본 별 이미지와 입자 움직임을 바탕으로 만든 등장 연출을 추가했어요. 바탕화면 풀숲에도 적용하며, 동작 줄이기 설정을 지원해요.&lt;/p&gt;&lt;h3&gt;화면과 사용성&lt;/h3&gt;&lt;p&gt;보상 안내의 핵심 수치를 카드로 정리하고, 도움말·가방·변신·설정 설명을 주제별 문단과 왼쪽 정렬로 다듬었습니다.&lt;/p&gt;&lt;p&gt;상단 도구 모음을 음악 컨트롤·가방·더보기 메뉴로 정리했어요. 곡 선택과 음소거를 묶고, 날짜·설정·도움말은 더보기에 배치했어요. 새 위치에 맞춰 온보딩과 키보드 복귀도 연결했어요.&lt;/p&gt;&lt;p&gt;토큰 집계 중에는 새로고침 아이콘이 회전하며 버튼 크기를 유지합니다.&lt;/p&gt;&lt;p&gt;가방에서 도구를 사용하거나 지니게 한 뒤, 진화 확인 창에서 돌아온 뒤에도 스크롤 위치를 유지합니다.&lt;/p&gt;&lt;p&gt;도감 첫 화면에서 내 친구들·전국도감·메가진화·거다이맥스를 바로 전환할 수 있습니다. 특별한 모습마다 수집 진행도와 이름·도구 검색, 변신·해금·보유 필터를 제공합니다.&lt;/p&gt;&lt;p&gt;변신 모습·설정·도감·보상권·음악의 선택 목록을 공통 테마로 통일했습니다. 검색창·입력창·체크박스와 키보드 포커스도 같은 스타일을 사용합니다.&lt;/p&gt;&lt;h3&gt;언어와 다운로드&lt;/h3&gt;&lt;p&gt;한국어·영어·일본어·중국어(간체)를 지원해요. 시스템 언어에 맞춰 시작하고 설정에서 바꿀 수 있어요. 다운로드 웹에서도 언어를 선택할 수 있어요.&lt;/p&gt;&lt;p&gt;설치용 DMG와 업데이트용 ZIP을 구분해 제공해요.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/JeonDoGyun/pocket-garden-release/releases/download/v1.5.0/PokeGarden-1.5.0-arm64.zip" length="591314492" type="application/octet-stream" sparkle:edSignature="VOYrdGk2McxJ0MUESLOAIEFnDfzM2ROtS4/GiUUZS98C9NWDzaB+YNK1MG3wWI64me+2NDlBm4i8YCoc/dgwAA==" />
     </item>
   </channel>
 </rss>
