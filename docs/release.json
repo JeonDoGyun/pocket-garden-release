@@ -1,12 +1,12 @@
 {
-  "version": "1.5.0",
-  "date": "2026-11-30",
+  "version": "1.6.0",
+  "date": "2026-12-03",
   "repository": "JeonDoGyun/pocket-garden-release",
-  "tag": "v1.5.0",
-  "asset": "PokeGarden-1.5.0-arm64.dmg",
+  "tag": "v1.6.0",
+  "asset": "PokeGarden-1.6.0-arm64.dmg",
   "minimumMacOS": "13",
   "architecture": "Apple Silicon",
   "downloadReady": true,
-  "sizeBytes": 627052385,
-  "downloadURL": "https://github.com/JeonDoGyun/pocket-garden-release/releases/download/v1.5.0/PokeGarden-1.5.0-arm64.dmg"
+  "sizeBytes": 633720407,
+  "downloadURL": "https://github.com/JeonDoGyun/pocket-garden-release/releases/download/v1.6.0/PokeGarden-1.6.0-arm64.dmg"
 }
